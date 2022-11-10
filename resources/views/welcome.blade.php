@@ -57,7 +57,7 @@
                 </div>
             </div>
             <div class="hidden sm:mt-10 sm:flex lg:mt-0 lg:grow lg:basis-0 lg:justify-end">
-                <x-button.gold class="inline-flex justify-center" href="#newsletter">
+                <x-button.gold class="inline-flex justify-center" href="https://www.billetweb.fr/le-bal-des-pilotes-gala-des-30-ans">
                     Obtenir mes billets !
                 </x-button.gold>
             </div>
@@ -95,7 +95,7 @@
                             <span class="text-[#D2AA51] font-medium">la préservation de l’environnement par le monde aéronautique</span>.
                         </p>
                     </div>
-                    <x-button.gold class="inline-flex justify-center mt-10 w-full sm:hidden" href="#newsletter">
+                    <x-button.gold class="inline-flex justify-center mt-10 w-full sm:hidden" href="https://www.billetweb.fr/le-bal-des-pilotes-gala-des-30-ans">
                         Obtenir mes billets !
                     </x-button.gold>
                 </div>
@@ -112,8 +112,7 @@
                                 Suivez les actualités du Gala
                             </p>
                             <p class="mt-4 text-lg tracking-tight text-white">
-                                Recevez des mises à jour sur le Bal des Pilotes et soyez parmi les premiers informés de
-                                l'ouverture des ventes de billets en octobre.
+                                Recevez des mises à jour sur le Bal des Pilotes.
                             </p>
                         </div>
                         <form method="POST" action="https://members.agepac.org/mailcoach/subscribe/72eed3e0-43c8-4bb9-960c-200d7ced6188">
