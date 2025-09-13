@@ -150,7 +150,10 @@
                                 Recevez des mises à jour sur le Bal des Pilotes.
                             </p>
                         </div>
-                        <form method="POST" action="https://members.agepac.org/mailcoach/subscribe/72eed3e0-43c8-4bb9-960c-200d7ced6188">
+                        <form
+                            action="https://agepac.mailcoach.app/subscribe/674cd00e-82fc-479f-8bae-f7b78fa8f3ba"
+                            method="post"
+                        >
                             <input type="hidden" name="tags" value="origin:landing-page">
 
                             <h3 class="text-lg font-semibold tracking-tight text-white">
