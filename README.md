@@ -1,4 +1,4 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/clarkewing/gala.agepac.org/refs/heads/master/public/icon-512.png" width="400" alt="AGEPAC 30 year anniversary logo"></a></p>
+<p align="center"><a href="https://gala.agepac.org" target="_blank"><img src="https://github.com/clarkewing/gala.agepac.org/blob/master/public/icon-512.png?raw=true" width="400" alt="AGEPAC 30 year anniversary logo"></a></p>
 
 # Le Bal des Pilotes - AGEPAC Gala
 
