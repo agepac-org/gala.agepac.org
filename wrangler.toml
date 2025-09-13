@@ -1,0 +1,10 @@
+name = "gala-agepac"
+compatibility_date = "2024-01-01"
+workers_dev = false
+
+[[routes]]
+pattern = "gala.agepac.org"
+custom_domain = true
+
+[assets]
+directory = "dist"
