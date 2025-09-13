@@ -18,13 +18,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
     <!-- / Fonts -->
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="{{ mix('css/app.css') }}">
-    <!-- / Styles -->
-
-    <!-- Scripts -->
-    <script src="https://unpkg.com/alpinejs@3.10.3/dist/cdn.min.js" defer></script>
-    <!-- / Scripts -->
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 
     <!-- Fathom - beautiful, simple website analytics -->
     <script src="https://battery-stunning.agepac.org/script.js" data-site="KUNUHNAM" defer></script>
@@ -141,7 +135,7 @@
 
         <section id="newsletter" aria-label="Newsletter">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div class="relative -mx-4 overflow-hidden bg-blue-900 bg-opacity-20 py-20 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:rounded-5xl md:px-16 xl:px-24 xl:py-36">
+                <div class="relative -mx-4 overflow-hidden bg-blue-900/20 py-20 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:rounded-5xl md:px-16 xl:px-24 xl:py-36">
                     <x-sparkles-top-left class="absolute right-0 bottom-0 -scale-100 translate-x-[8%] translate-y-[6%] blur-sm" />
                     <div class="relative mx-auto grid max-w-2xl grid-cols-1 gap-x-32 gap-y-14 xl:max-w-none xl:grid-cols-2">
                         <div>
