@@ -20,9 +20,13 @@
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-    <!-- Fathom - beautiful, simple website analytics -->
-    <script src="https://battery-stunning.agepac.org/script.js" data-site="KUNUHNAM" defer></script>
-    <!-- / Fathom -->
+    @if(config('services.cloudflare-analytics.token'))
+        <script
+            defer
+            src='https://static.cloudflareinsights.com/beacon.min.js'
+            data-cf-beacon='{"token": "{{ config('services.cloudflare-analytics.token') }}"}'
+        ></script>
+    @endif
 </head>
 
 <body>
