@@ -1,61 +1,201 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/clarkewing/gala.agepac.org/refs/heads/master/public/icon-512.png" width="400" alt="AGEPAC 30 year anniversary logo"></a></p>
+
+# Le Bal des Pilotes - AGEPAC Gala
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+<a href="https://github.com/clarkewing/gala.agepac.org/actions/workflows/tests.yml"><img src="https://github.com/clarkewing/gala.agepac.org/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+<a href="https://github.com/clarkewing/gala.agepac.org/actions/workflows/code-quality.yml"><img src="https://github.com/clarkewing/gala.agepac.org/actions/workflows/code-quality.yml/badge.svg" alt="Code Quality"></a>
 </p>
 
-## About Laravel
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+The official landing page for the AGEPAC (Association Générale des Étudiants Pilotes de l'Aviation Civile) Gala event, deployed at [gala.agepac.org](https://gala.agepac.org).
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## About
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+This project is a Laravel-based static site that showcases the annual AGEPAC Gala event "Le Bal des Pilotes" (The Pilots' Ball). The site is built using modern web technologies and deployed as a static site to Cloudflare Workers for optimal performance and global distribution.
 
-## Learning Laravel
+## Tech Stack
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- **Backend**: Laravel 12 (PHP 8.2+)
+- **Frontend**: TailwindCSS 4, AlpineJS 3, Vite 7
+- **Testing**: Pest 4, Playwright
+- **Deployment**: Cloudflare Workers
+- **CI/CD**: GitHub Actions
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## Prerequisites
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- PHP 8.2 or higher
+- Node.js 22 or higher
+- Composer 2
+- npm or yarn
 
-## Laravel Sponsors
+## Installation
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+1. Clone the repository:
+```bash
+git clone https://github.com/clarkewing/gala.agepac.org.git
+cd gala.agepac.org
+```
 
-### Premium Partners
+2. Install PHP dependencies:
+```bash
+composer install
+```
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+3. Install Node.js dependencies:
+```bash
+npm ci
+```
+
+4. Set up environment configuration:
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+## Development
+
+### Quick Start
+
+The project includes a convenient development script that runs all necessary services:
+
+```bash
+composer dev
+```
+
+This command starts:
+- Laravel development server
+- Queue worker
+- Log monitoring (Pail)
+- Vite development server with hot reloading
+
+### Manual Development Setup
+
+Alternatively, you can run services individually:
+
+```bash
+# Start Laravel development server
+php artisan serve
+
+# In another terminal, start Vite for asset compilation
+npm run dev
+```
+
+### Building Assets
+
+To build assets for production:
+
+```bash
+npm run build
+```
+
+### Static Site Export
+
+This project uses `spatie/laravel-export` to generate a static version of the site:
+
+```bash
+php artisan export
+```
+
+The static files will be generated in the `dist/` directory.
+
+## Testing
+
+### Run All Tests
+
+```bash
+composer test
+```
+
+This runs both linting and unit tests.
+
+### Individual Test Commands
+
+```bash
+# Lint code with Laravel Pint
+composer lint
+
+# Run unit tests with Pest
+composer test:unit
+
+# Install Playwright browsers (for browser tests)
+npx playwright install --with-deps
+```
+
+## Deployment
+
+The project uses GitHub Actions for automated deployment:
+
+1. **Tests**: Automatically run on every push and pull request
+2. **Deployment**: Automatically deploys to Cloudflare Workers when tests pass on the `master` branch
+
+### Manual Deployment
+
+If you need to deploy manually:
+
+1. Build the project:
+```bash
+composer install --no-dev --optimize-autoloader
+npm ci
+npm run build
+```
+
+2. Export the static site:
+```bash
+php artisan export
+```
+
+3. Deploy to Cloudflare Workers:
+```bash
+npx wrangler deploy
+```
+
+### Environment Variables
+
+For production deployment, the following environment variables are automatically configured:
+- `APP_ENV=production`
+- `APP_DEBUG=false`
+- `APP_URL` (defaults to https://gala.agepac.org)
+- `APP_NAME` (defaults to "Le Bal des Pilotes")
+- `MAILCOACH_LIST_KEY`
+- `CLOUDFLARE_ANALYTICS_TOKEN` (optional)
+
+## Project Structure
+
+- `app/` - Laravel application code
+- `resources/views/` - Blade templates
+- `resources/css/` & `resources/js/` - Frontend assets
+- `tests/` - Test files (Pest/PHPUnit)
+- `public/` - Public assets
+- `dist/` - Generated static site (after export)
+- `.github/workflows/` - GitHub Actions CI/CD
+
+## Scripts
+
+The project includes several useful Composer scripts:
+
+- `composer dev` - Start all development services
+- `composer test` - Run all tests (lint and unit)
+- `composer lint` - Run code linting
+- `composer test:lint` - Test code style without fixing
+- `composer test:unit` - Run unit tests only
 
 ## Contributing
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature-name`
+3. Make your changes and add tests
+4. Run the test suite: `composer test`
+5. Commit your changes: `git commit -m 'Add feature'`
+6. Push to the branch: `git push origin feature-name`
+7. Submit a pull request
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Please ensure your code follows the project's coding standards by running `composer lint` before submitting.
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This project is licensed under the MIT License. See the `composer.json` file for details.
+
+---
+
+Built with ❤️ for the AGEPAC community
