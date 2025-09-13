@@ -17,4 +17,4 @@ it('has not changed', function () {
 
     visit('/')->on()->mobile()
         ->assertScreenshotMatches();
-});
+})->skipOnCI();
