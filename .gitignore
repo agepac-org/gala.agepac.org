@@ -19,6 +19,7 @@
 /public/storage
 /storage/*.key
 /storage/pail
+/tests/.pest
 /vendor
 Homestead.json
 Homestead.yaml
