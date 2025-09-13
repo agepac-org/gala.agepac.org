@@ -151,7 +151,7 @@
                             </p>
                         </div>
                         <form
-                            action="https://agepac.mailcoach.app/subscribe/674cd00e-82fc-479f-8bae-f7b78fa8f3ba"
+                            action="https://agepac.mailcoach.app/subscribe/{{ config('services.mailcoach.list-key') }}"
                             method="post"
                         >
                             <input type="hidden" name="tags" value="origin:landing-page">

@@ -18,4 +18,8 @@ return [
         'token' => env('CLOUDFLARE_ANALYTICS_TOKEN'),
     ],
 
+    'mailcoach' => [
+        'list-key' => env('MAILCOACH_LIST_KEY'),
+    ],
+
 ];
