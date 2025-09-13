@@ -1,0 +1,37 @@
+<div class="relative pt-10 sm:pt-6 md:pt-10 pb-20 sm:py-24">
+    <div class="absolute inset-x-0 -top-36 -bottom-14 overflow-hidden bg-universe">
+        <x-sparkles-side class="hidden lg:block absolute bottom-0 left-0 -scale-x-100 sm:left-1/2 sm:translate-y-[-6%] sm:translate-x-[-120%] lg:translate-x-[-158%] xl:translate-x-[-165%]" />
+        <x-sparkles-side class="hidden lg:block absolute bottom-0 right-0 sm:right-1/2 sm:translate-y-[-6%] sm:translate-x-[120%] lg:translate-x-[158%] xl:translate-x-[165%]" />
+        <x-sparkles-side class="lg:hidden absolute top-0 right-0 rotate-90 translate-y-[-64%] translate-x-[-15%] md:scale-[115%] md:translate-y-[-68%] md:translate-x-[-23%]" />
+        <div class="absolute inset-x-0 top-0 h-32 sm:h-40 bg-gradient-to-b from-universe"></div>
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-universe via-universe"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+        <div class="mx-auto max-w-2xl lg:max-w-4xl lg:px-12">
+            <h1 class="mx-auto flex flex-col w-auto font-display text-4xl font-bold tracking-tighter text-white sm:text-5xl lg:text-7xl">
+                <span class="sr-only">Le Bal des Pilotes - </span>
+                <span class="">30 ans</span>
+                <x-text-rotate :options="['de l’AGEPAC', 'de passion', 'de compagnonnage', 'de résilience', 'de rayonnement', 'de partage']" />
+            </h1>
+            <div class="mt-6 space-y-6 font-sans text-2xl tracking-tight text-gray-100">
+                <p>
+                    2022 marque le trentième anniversaire de l'AGEPAC. Fondée en 1992, notre association de loi
+                    1901 constituée par les Élèves Pilotes de Ligne (EPL) issus de la formation ENAC travaille
+                    depuis 30 ans à la promotion de la filière d'État, ainsi qu'à la promotion de l'aviation en
+                    général.
+                </p>
+                <p>
+                    Le Bal des Pilotes viendra conclure cette année d'anniversaire autour d'un évènement qui
+                    mettra en valeur les engagements des EPL dans l'aéronautique, les promotions d'EPL diplômés,
+                    et encouragera nos partenaires à soutenir deux causes qui nous tiennent à coeur :
+                    <span class="text-[#D2AA51] font-medium">la diversité dans les cockpits</span>
+                    et
+                    <span class="text-[#D2AA51] font-medium">la préservation de l'environnement par le monde aéronautique</span>.
+                </p>
+            </div>
+            <x-button.gold class="inline-flex justify-center mt-10 w-full sm:hidden" href="https://www.billetweb.fr/le-bal-des-pilotes-gala-des-30-ans">
+                Obtenir mes billets !
+            </x-button.gold>
+        </div>
+    </div>
+</div>
