@@ -1,13 +1,16 @@
 {
-    "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "clarkewing/gala.agepac.org",
+    "description": "The AGEPAC Gala landing page.",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": [
-        "laravel",
-        "framework"
-    ],
+    "homepage": "https://gala.agepac.org",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "Hugo Clarke-Wing",
+            "email": "hugo.clarke-wing@agepac.org",
+            "role": "Developer"
+        }
+    ],
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0",
@@ -55,9 +58,18 @@
             "Composer\\Config::disableProcessTimeout",
             "npx concurrently -c \"#93c5fd,#c4b5fd,#fb7185,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"php artisan pail --timeout=0\" \"npm run dev\" --names=server,queue,logs,vite --kill-others"
         ],
-        "test": [
+        "lint": "pint -v --parallel",
+        "test:lint": "pint --test -v --parallel",
+        "test:coverage": "pest --coverage --min=100",
+        "test:type-coverage": "pest --type-coverage --min=100  --memory-limit=-1",
+        "test:unit": [
             "@php artisan config:clear --ansi",
-            "@php artisan test"
+            "pest --colors=always"
+        ],
+        "test": [
+            "@test:lint",
+            "@test:type-coverage",
+            "@test:unit"
         ]
     },
     "extra": {
