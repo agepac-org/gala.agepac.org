@@ -60,12 +60,12 @@ jobs:
 
       - name: Set production environment variables
         run: |
-          echo "APP_ENV=production" >> .env
-          echo "APP_DEBUG=false" >> .env
-          echo "APP_URL=${{ vars.APP_URL || 'https://gala.agepac.org' }}" >> .env
-          echo "APP_NAME=${{ vars.APP_NAME || 'Le Bal des Pilotes' }}" >> .env
+          echo 'APP_ENV=production' >> .env
+          echo 'APP_DEBUG=false' >> .env
+          echo 'APP_URL="${{ vars.APP_URL || 'https://gala.agepac.org' }}"' >> .env
+          echo 'APP_NAME="${{ vars.APP_NAME || 'Le Bal des Pilotes' }}"' >> .env
           if [ -n "${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}" ]; then
-            echo "CLOUDFLARE_ANALYTICS_TOKEN=${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}" >> .env
+            echo 'CLOUDFLARE_ANALYTICS_TOKEN=${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}'' >> .env
           fi
 
       - name: Build assets
