@@ -5,10 +5,10 @@
             <div class="relative mx-auto grid max-w-2xl grid-cols-1 gap-x-32 gap-y-14 xl:max-w-none xl:grid-cols-2">
                 <div>
                     <p class="font-display text-4xl font-medium tracking-tighter text-white sm:text-5xl">
-                        Suivez les actualités du Gala
+                        Restez informés
                     </p>
                     <p class="mt-4 text-lg tracking-tight text-white">
-                        Recevez des mises à jour sur le Bal des Pilotes.
+                        Recevez les actualités de l'AGEPAC et soyez les premiers informés de nos prochains évènements.
                     </p>
                 </div>
                 <form
