@@ -18,10 +18,14 @@
     {{ $attributes->class(['relative overflow-y-hidden']) }}
 >
     <div x-ref="options">
-        @foreach($options as $text)
+        @foreach ($options as $text)
             <span
-                class="leading-tight whitespace-nowrap block absolute"
-                :class="{ '-translate-y-full': $el == previous, 'transition-transform duration-300': $el == current || $el == previous, 'translate-y-full': $el != current && $el != previous }"
+                class="absolute block leading-tight whitespace-nowrap"
+                :class="{
+                    '-translate-y-full': $el == previous,
+                    'transition-transform duration-300': $el == current || $el == previous,
+                    'translate-y-full': $el != current && $el != previous,
+                }"
             >
                 {{ $text }}
             </span>
@@ -29,5 +33,5 @@
     </div>
 
     <!-- Ensure height is properly set and prevent layout shift on initialization -->
-    <span class="leading-tight whitespace-nowrap block" :class="{ 'invisible': current }">{{ $options[0] }}</span>
+    <span class="block leading-tight whitespace-nowrap" :class="{ invisible: current }">{{ $options[0] }}</span>
 </div>
