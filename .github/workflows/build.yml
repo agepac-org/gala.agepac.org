@@ -1,0 +1,60 @@
+name: Build
+
+# Shared by the CI and Deploy workflows: checks the code style, then exports the site to dist/.
+on:
+  workflow_call:
+    inputs:
+      upload:
+        description: Upload dist/ as an artifact for a later job.
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: 8.4
+          tools: composer:v2
+          coverage: none
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: composer install --no-interaction --no-progress
+
+      - run: npm ci
+
+      - name: Check code style
+        run: vendor/bin/pint --test
+
+      # Builds the assets with Vite, then renders the Blade views to dist/.
+      # Public values, so repository variables rather than secrets.
+      - run: php artisan export
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_ANALYTICS_TOKEN }}
+          MAILCOACH_LIST_KEY: ${{ vars.MAILCOACH_LIST_KEY }}
+
+      - name: Check the page exported correctly
+        run: |
+          grep -q 'Le Bal des Pilotes' dist/index.html
+          grep -q '/build/assets/' dist/index.html
+          ! grep -qE '<x-|\{\{' dist/index.html
+
+      - if: inputs.upload
+        uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+          retention-days: 7
