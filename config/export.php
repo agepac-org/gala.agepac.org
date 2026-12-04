@@ -32,7 +32,8 @@ return [
      */
     'exclude_file_patterns' => [
         '/\.php$/',
-        '/mix-manifest\.json$/',
+        '/public\/build\/manifest\.json$/',
+        '/public\/hot$/',
     ],
 
     /*
