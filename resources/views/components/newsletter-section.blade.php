@@ -8,7 +8,7 @@
                         Restez informés
                     </p>
                     <p class="mt-4 text-lg tracking-tight text-white">
-                        Recevez les actualités de l'AGEPAC et soyez les premiers informés de nos prochains évènements.
+                        Recevez les actualités de l’AGEPAC et soyez les premiers informés de nos prochains évènements.
                     </p>
                 </div>
                 <form
@@ -34,7 +34,7 @@
                             class="bg-universe focus-visible:outline-universe inline-flex justify-center rounded-2xl p-4 text-base font-semibold text-white hover:brightness-200 focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 active:text-white/70"
                             type="submit"
                         >
-                            <span class="sr-only sm:not-sr-only">Je m'abonne !</span>
+                            <span class="sr-only sm:not-sr-only">Je m’abonne !</span>
                             <span class="sm:hidden">
                                 <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6">
                                     <path d="m14 7 5 5-5 5M19 12H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />

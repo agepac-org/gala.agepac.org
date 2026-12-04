@@ -15,23 +15,23 @@
             </h1>
             <div class="mt-6 space-y-6 font-sans text-2xl tracking-tight text-gray-100">
                 <p>
-                    2022 a marqué le trentième anniversaire de l'AGEPAC. Fondée en 1992, notre association de loi 1901
+                    L’année 2022 a marqué le trentième anniversaire de l’AGEPAC. Fondée en 1992, notre association
                     constituée par les Élèves Pilotes de Ligne (EPL) issus de la formation ENAC œuvre depuis à la
-                    promotion de la filière d'État, ainsi qu'à la promotion de l'aviation en général.
+                    promotion de la filière d’État, ainsi qu’à la promotion de l’aviation en général.
                 </p>
                 <p>
-                    Le 10 décembre 2022, le Bal des Pilotes a conclu cette année d'anniversaire autour d'un évènement
-                    qui a mis en valeur les engagements des EPL dans l'aéronautique et les promotions d'EPL diplômés, et
+                    Le 10 décembre 2022, le Bal des Pilotes a conclu cette année d’anniversaire autour d’un évènement
+                    qui a mis en valeur les engagements des EPL dans l’aéronautique et les promotions d’EPL diplômés, et
                     invité nos partenaires à soutenir deux causes qui nous tiennent à coeur :
                     <span class="font-medium text-[#D2AA51]">la diversité dans les cockpits</span>
                     et
                     <span class="font-medium text-[#D2AA51]"
-                        >la préservation de l'environnement par le monde aéronautique</span
+                        >la préservation de l’environnement par le monde aéronautique</span
                     >.
                 </p>
             </div>
             <x-button.gold class="mt-10 inline-flex w-full justify-center sm:hidden" href="https://agepac.org/">
-                Découvrir l'AGEPAC
+                Découvrir l’AGEPAC
             </x-button.gold>
         </div>
     </div>
