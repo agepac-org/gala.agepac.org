@@ -1,9 +1,9 @@
-<p align="center"><a href="https://gala.agepac.org" target="_blank"><img src="https://github.com/clarkewing/gala.agepac.org/blob/main/public/icon-512.png?raw=true" height="200" alt="AGEPAC 30 year anniversary logo"></a></p>
+<p align="center"><a href="https://gala.agepac.org" target="_blank"><img src="https://github.com/agepac-org/gala.agepac.org/blob/main/public/icon-512.png?raw=true" height="200" alt="AGEPAC 30 year anniversary logo"></a></p>
 
 # Le Bal des Pilotes - AGEPAC Gala
 
 <p align="center">
-<a href="https://github.com/clarkewing/gala.agepac.org/actions/workflows/ci.yml"><img src="https://github.com/clarkewing/gala.agepac.org/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="https://github.com/agepac-org/gala.agepac.org/actions/workflows/ci.yml"><img src="https://github.com/agepac-org/gala.agepac.org/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
 
 The official landing page for the AGEPAC (Association Générale des Étudiants Pilotes de l'Aviation Civile) Gala event, deployed at [gala.agepac.org](https://gala.agepac.org).
