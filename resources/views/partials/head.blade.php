@@ -4,10 +4,10 @@
     <title>Le Bal des Pilotes - Le Gala des 30 ans de l'AGEPAC</title>
     <meta name="description" content=""/>
 
-    <link rel="icon" href="{{ asset('icon.svg') }}" type="image/svg+xml">
-    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
-    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
-    <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
     <meta name="theme-color" content="rgb(0, 10, 51)">
 
     <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
