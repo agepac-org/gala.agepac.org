@@ -1,0 +1,48 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
+    with:
+      upload: true
+
+  # Recorded on GitHub as a deployment to the production environment.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    environment:
+      name: production
+      url: ${{ vars.APP_URL || 'https://gala.agepac.org' }}
+
+    steps:
+      # For wrangler.toml.
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+
+      # Repository variables may not reach Dependabot PRs, so CI can't check this; Deploy does.
+      - name: Check the newsletter form has a Mailcoach list key
+        run: grep -qE 'mailcoach\.app/subscribe/[^"]+"' dist/index.html
+
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

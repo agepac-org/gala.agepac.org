@@ -1,9 +1,9 @@
-<p align="center"><a href="https://gala.agepac.org" target="_blank"><img src="https://github.com/clarkewing/gala.agepac.org/blob/main/public/icon-512.png?raw=true" height="200" alt="AGEPAC 30 year anniversary logo"></a></p>
+<p align="center"><a href="https://gala.agepac.org" target="_blank"><img src="https://github.com/agepac-org/gala.agepac.org/blob/main/public/icon-512.png?raw=true" height="200" alt="AGEPAC 30 year anniversary logo"></a></p>
 
 # Le Bal des Pilotes - AGEPAC Gala
 
 <p align="center">
-<a href="https://github.com/clarkewing/gala.agepac.org/actions/workflows/ci.yml"><img src="https://github.com/clarkewing/gala.agepac.org/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="https://github.com/agepac-org/gala.agepac.org/actions/workflows/deploy.yml"><img src="https://github.com/agepac-org/gala.agepac.org/actions/workflows/deploy.yml/badge.svg" alt="Deploy"></a>
 </p>
 
 The official landing page for the AGEPAC (Association Générale des Étudiants Pilotes de l'Aviation Civile) Gala event, deployed at [gala.agepac.org](https://gala.agepac.org).
@@ -39,7 +39,7 @@ Code style (PHP and Blade) is [Pint](https://laravel.com/docs/pint), configured 
 
 ## Deployment
 
-Every push to `main` runs `php artisan export` (which builds the assets with Vite, then renders the page to `dist/`) and deploys `dist/` to Cloudflare via GitHub Actions (`.github/workflows/ci.yml`). Pull requests only check code style and build.
+Every push to `main` runs `php artisan export` (which builds the assets with Vite, then renders the page to `dist/`) and deploys `dist/` to Cloudflare via GitHub Actions (`.github/workflows/deploy.yml`), recording it as a deployment to the `production` environment on GitHub. Pull requests only check code style and build (`.github/workflows/ci.yml`). Both share `.github/workflows/build.yml`.
 
 The workflow needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. It also reads the `MAILCOACH_LIST_KEY` (required) and `CLOUDFLARE_ANALYTICS_TOKEN` (optional) repository variables, plus `APP_URL` to override `https://gala.agepac.org`. They're variables rather than secrets because they end up in the public page.
 
