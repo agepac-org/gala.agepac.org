@@ -7,7 +7,7 @@
         <x-header />
         <main>
             <x-hero-section />
-            <x-tombola-section />
+            <x-thanks-section />
             <x-newsletter-section />
         </main>
         <x-footer />

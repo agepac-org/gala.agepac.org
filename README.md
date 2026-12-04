@@ -22,7 +22,7 @@ A Laravel 13 app used only to render Blade views, exported to static HTML with [
 - `routes/web.php` — the page's title, description and social preview tags, via [Laravel Head](https://laravel.com/docs/head)
 - `config/services.php` — the Mailcoach list key and Cloudflare Analytics token, read from `MAILCOACH_LIST_KEY` and `CLOUDFLARE_ANALYTICS_TOKEN`
 
-Nothing runs server-side in production: the newsletter form posts directly to Mailcoach, and the tombola links to HelloAsso. The route skips the `web` middleware group, so no database, sessions or `APP_KEY` are needed.
+Nothing runs server-side in production: the newsletter form posts directly to Mailcoach. The route skips the `web` middleware group, so no database, sessions or `APP_KEY` are needed.
 
 ## Development
 

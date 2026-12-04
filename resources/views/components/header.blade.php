@@ -16,11 +16,8 @@
             </div>
         </div>
         <div class="hidden sm:mt-10 sm:flex lg:mt-0 lg:grow lg:basis-0 lg:justify-end">
-            <x-button.gold
-                class="inline-flex justify-center"
-                href="https://www.billetweb.fr/le-bal-des-pilotes-gala-des-30-ans"
-            >
-                Obtenir mes billets !
+            <x-button.gold class="inline-flex justify-center" href="https://agepac.org/">
+                Découvrir l’AGEPAC
             </x-button.gold>
         </div>
     </div>
