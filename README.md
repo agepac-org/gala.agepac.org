@@ -39,7 +39,7 @@ Code style (PHP and Blade) is [Pint](https://laravel.com/docs/pint), configured 
 
 ## Deployment
 
-Every push to `main` runs `php artisan export` (which builds the assets with Vite, then renders the page to `dist/`) and deploys `dist/` to Cloudflare via GitHub Actions (`.github/workflows/ci.yml`). Pull requests only check code style and build.
+Every push to `main` runs `php artisan export` (which builds the assets with Vite, then renders the page to `dist/`) and deploys `dist/` to Cloudflare via GitHub Actions (`.github/workflows/ci.yml`), recording it as a deployment to the `production` environment on GitHub. Pull requests only check code style and build.
 
 The workflow needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. It also reads the `MAILCOACH_LIST_KEY` (required) and `CLOUDFLARE_ANALYTICS_TOKEN` (optional) repository variables, plus `APP_URL` to override `https://gala.agepac.org`. They're variables rather than secrets because they end up in the public page.
 
