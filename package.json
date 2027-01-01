@@ -13,11 +13,11 @@
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.3.5",
-        "laravel-vite-plugin": "^3.2.1",
-        "prettier": "^3.10.2",
+        "laravel-vite-plugin": "^3.2.2",
+        "prettier": "^3.10.3",
         "prettier-plugin-blade": "^3.3.3",
         "prettier-plugin-tailwindcss": "^0.8.1",
         "tailwindcss": "^4.3.5",
-        "vite": "^8.4.1"
+        "vite": "^8.4.6"
     }
 }
